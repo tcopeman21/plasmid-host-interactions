@@ -15,10 +15,12 @@ a GPU.
 
 ## Data
 
-Not here, about 270 MB. Download both from the Zenodo record in the paper and
-unpack them beside the scripts as `data/` and `models/`. Raw reads are a
-separate deposit under the accession in the same statement, and only scripts
-01 to 09 need them.
+The tables and the trained weights are not here, about 270 MB. Download them
+from the record cited in the paper and unpack them beside the scripts as
+`data/` and `models/`.
+
+Illumina reads for the randomised insert library are at the European
+Nucleotide Archive under PRJEB111928. Only scripts 01 to 09 read them.
 
 ## Running
 
