@@ -33,8 +33,8 @@ The numbered scripts run in that order. 01 to 20 take arguments, so pass
     17-18   five-fold cross-validation of the U-Net
     19-22   fine-tuning, validation, held-out tests
     23-30   benchmarks and sequence-feature tables
-    31-43   the published figures
-    44-45   the sequence and source data deposits
+    31-46   the published figures
+    47-48   the sequence and source data deposits
 
 The unnumbered files are not steps. `unet.py`, `dataset.py`, `dna.py`,
 `sliding_window.py`, `aggregate.py` and `predict.py` are the model, imported
@@ -66,8 +66,8 @@ scripts import.
 | S17 | `45_make_part_profiles.py` |
 | S18 | `46_make_mammalian_expression.py` |
 
-Figures 1, 2A, 3A, 3C, 4A, 4D and 5A are schematics. Figures 2F and 5D are
-tables set in the figure. Figures S1 to S6 and S8 are measurements made before
+Figures 1A, 1B, 2A, 3A, 3C, 4A, 4D and 5A are schematics. Figures 2F and 5D are
+tables set in the figure. Figures S3, S4, S6 and S8 are measurements made before
 these screens and are not drawn here.
 
 ## Needs more than the deposit
@@ -83,4 +83,4 @@ them.
 ## Citation
 
 Copeman et al. Massively parallel screens of random DNA enable plasmid
-redesign for higher yield. *Nature Communications* (in press).
+redesign for higher yield.
