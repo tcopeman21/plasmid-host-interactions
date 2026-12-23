@@ -43,6 +43,9 @@ scripts import.
 
 | figure | script |
 |---|---|
+| S1 | `42_make_nanopore_validation.py` |
+| S2 | `43_make_host_metric_correlations.py` |
+| S5 | `44_make_transcription_profiles.py` |
 | 2B, 2C, 2D | `10_mechanism_analysis.py` |
 | 2E, S7 | `16_run_pairwise_ranking_ablation.py` |
 | 3D, S9 | `11_train_random_forest.py`, then `12_evaluate_random_forest.py --held-out` |
@@ -58,8 +61,8 @@ scripts import.
 | S14 | `39_make_finetuning_data_requirement.py` |
 | S15 | `40_make_plasmid_burden_profiles.py` |
 | S16 | `27_make_part_parameters.py`, then `41_make_codon_adaptation_index.py` |
-| S17 | `42_make_part_profiles.py` |
-| S18 | `43_make_mammalian_expression.py` |
+| S17 | `45_make_part_profiles.py` |
+| S18 | `46_make_mammalian_expression.py` |
 
 Figures 1, 2A, 3A, 3C, 4A, 4D and 5A are schematics. Figures 2F and 5D are
 tables set in the figure. Figures S1 to S6 and S8 are measurements made before
